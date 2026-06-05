@@ -1,0 +1,61 @@
+/* Reinicio */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Página */
+body{
+    background: #d8dee8;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Encabezado azul */
+header{
+    background: #1695e8;
+    text-align: center;
+    padding: 40px;
+}
+
+header h1{
+    color: white;
+    font-size: 70px;
+    font-family: Georgia, serif;
+    text-shadow: 3px 3px 6px gray;
+}
+
+/* Menú morado */
+nav{
+    background: #8a2be2;
+    text-align: center;
+    padding: 25px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 25px;
+    font-size: 22px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: #ffd700;
+}
+
+/* Espacio vacío gris */
+main{
+    flex: 1;
+    background: #d8dee8;
+}
+
+/* Footer azul */
+footer{
+    background: #1695e8;
+    height: 45px;
+}
